@@ -53,6 +53,7 @@ In future versions, this project can evolve into a more complete swap assistant 
 ### Deployed Contract Activity
 
 ![screenshots](contract2.png)
+<img width="1366" height="611" alt="image" src="https://github.com/user-attachments/assets/60a5b329-79b7-4853-a8d1-918238153f4c" />
 
 This screenshot shows the deployed contract on Stellar Expert Testnet, including the contract address, contract creation, and successful calls to `create_swap`, `mark_success`, and `mark_failed`.
 
